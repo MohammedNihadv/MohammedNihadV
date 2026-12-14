@@ -49,7 +49,7 @@ OPERATING AREAS
 ## FEATURED WORK
 
 * 🎵 **[Euphony](https://github.com/MohammedNihadv/Euphony)** — 100% ad-free, open-source offline-first music player built with Flutter for Android, Windows, macOS, and Linux.
-* 🏢 **[Fedaration Technologies](https://github.com/Fedaration-Technologies)** — Engineering suite powering **Fedaration ERP**, **DotBus** (transit & ETM POS), **Retreat HMS**, and **Applied AI** platforms at [fedaration.in](https://fedaration.in/).
+* 🏢 **[Fedaration Technologies](https://github.com/Fedaration-Technologies)** — Engineering suite powering future technology [fedaration.in](https://fedaration.in/).
 * 🌐 **[Portfolio](https://github.com/MohammedNihadv/Portfolio)** — Personal developer portfolio highlighting web, mobile, and security engineering work.
 
 ## ACTIVITY STATUS

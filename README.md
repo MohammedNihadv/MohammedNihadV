@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=700&height=70&lines=MHD+NIHAD;SECURE+SYSTEMS+%E2%80%A2+REAL+PRODUCTS" alt="MHD NIHAD" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=700&height=70&lines=MHD+NIHAD" alt="MHD NIHAD" />
   <br/>
 
   <code>Cybersecurity Researcher • Full-Stack Engineer • Flutter Developer • Founder @ Fedaration Technologies</code>

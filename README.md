@@ -6,23 +6,29 @@
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=MohammedNihadv&label=PROFILE%20VIEWS&style=for-the-badge&color=0f172a" />
-  <img src="https://img.shields.io/github/followers/MohammedNihadv?label=FOLLOWERS&style=for-the-badge&logo=github&color=111827&logoColor=38bdf8" />
-  <img src="https://img.shields.io/github/stars/MohammedNihadv?label=STARS&style=for-the-badge&logo=github&color=0f172a&logoColor=38bdf8" />
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=MohammedNihadv&label=PROFILE%20VIEWS&style=for-the-badge&color=0f172a" height="28" />
+    <img src="https://img.shields.io/github/followers/MohammedNihadv?label=FOLLOWERS&style=for-the-badge&logo=github&color=111827&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/github/stars/MohammedNihadv?label=STARS&style=for-the-badge&logo=github&color=0f172a&logoColor=38bdf8" height="28" />
+  </p>
 
-  <br/>
+  <p align="center">
+    <img src="https://img.shields.io/badge/CYBERSECURITY-RESEARCHER-0f172a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/badge/FULL--STACK-ENGINEER-111827?style=for-the-badge&logo=react&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/badge/FLUTTER-DEVELOPER-0f172a?style=for-the-badge&logo=flutter&logoColor=38bdf8" height="28" />
+  </p>
 
-  <img src="https://img.shields.io/badge/CYBERSECURITY-RESEARCHER-0f172a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/TYPESCRIPT-NEXT.JS%20%2F%20NESTJS-111827?style=for-the-badge&logo=typescript&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/FLUTTER-CROSS%20PLATFORM-0f172a?style=for-the-badge&logo=flutter&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/PYTHON-DJANGO%20%2F%20AI-111827?style=for-the-badge&logo=python&logoColor=38bdf8" />
+  <p align="center">
+    <img src="https://img.shields.io/badge/TYPESCRIPT-NEXT%20%26%20NEST-111827?style=for-the-badge&logo=typescript&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/badge/PYTHON-DJANGO%20%26%20AI-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/badge/POSTGRES-NEON%20%26%20REDIS-111827?style=for-the-badge&logo=postgresql&logoColor=38bdf8" height="28" />
+  </p>
 
-  <br/>
-
-  <img src="https://img.shields.io/badge/POSTGRES-NEON%20%2F%20REDIS-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/VAPT%20%26%20SOC-SECURITY-111827?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-  <img src="https://img.shields.io/badge/ELECTRON-DESKTOP%20POS-0f172a?style=for-the-badge&logo=electron&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/LINUX-SYSTEMS-111827?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <p align="center">
+    <img src="https://img.shields.io/badge/VAPT%20%26%20SOC-SECURITY-0f172a?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" height="28" />
+    <img src="https://img.shields.io/badge/ELECTRON-DESKTOP%20POS-111827?style=for-the-badge&logo=electron&logoColor=38bdf8" height="28" />
+    <img src="https://img.shields.io/badge/LINUX-SYSTEMS-0f172a?style=for-the-badge&logo=linux&logoColor=FCC624" height="28" />
+  </p>
 </div>
 
 ## SYSTEM PROFILE

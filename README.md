@@ -1,48 +1,56 @@
-<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=700&height=70&lines=MHD+NIHAD" alt="MHD NIHAD" /> <br/>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=700&height=70&lines=MHD+NIHAD;SECURE+SYSTEMS+%E2%80%A2+REAL+PRODUCTS" alt="MHD NIHAD" />
+  <br/>
 
-<code>Cybersecurity Researcher • Full-Stack Developer • Flutter Developer</code>
+  <code>Cybersecurity Researcher • Full-Stack Engineer • Flutter Developer • Founder @ Fedaration Technologies</code>
 
-<img src="https://komarev.com/ghpvc/?username=MohammedNihadv&label=PROFILE%20VIEWS&style=for-the-badge&color=0f172a" />
-<img src="https://img.shields.io/github/followers/MohammedNihadv?label=FOLLOWERS&style=for-the-badge&logo=github&color=111827&logoColor=38bdf8" />
-<img src="https://img.shields.io/github/stars/MohammedNihadv?label=STARS&style=for-the-badge&logo=github&color=0f172a&logoColor=38bdf8" />
+  <br/><br/>
 
-<img src="https://img.shields.io/badge/CYBERSECURITY-RESEARCHER-0f172a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-111827?style=for-the-badge&logo=react&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/FLUTTER-DEVELOPER-0f172a?style=for-the-badge&logo=flutter&logoColor=38bdf8" />
+  <img src="https://komarev.com/ghpvc/?username=MohammedNihadv&label=PROFILE%20VIEWS&style=for-the-badge&color=0f172a" />
+  <img src="https://img.shields.io/github/followers/MohammedNihadv?label=FOLLOWERS&style=for-the-badge&logo=github&color=111827&logoColor=38bdf8" />
+  <img src="https://img.shields.io/github/stars/MohammedNihadv?label=STARS&style=for-the-badge&logo=github&color=0f172a&logoColor=38bdf8" />
 
-<img src="https://img.shields.io/badge/SOC-ANALYSIS-111827?style=for-the-badge&logo=securityscorecard&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/VAPT-SECURITY-0f172a?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-<img src="https://img.shields.io/badge/MERN-STACK-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" />
-<img src="https://img.shields.io/badge/LINUX-SYSTEMS-0f172a?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <br/>
 
+  <img src="https://img.shields.io/badge/CYBERSECURITY-RESEARCHER-0f172a?style=for-the-badge&logo=kalilinux&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-NEXT.JS%20%2F%20NESTJS-111827?style=for-the-badge&logo=typescript&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/FLUTTER-CROSS%20PLATFORM-0f172a?style=for-the-badge&logo=flutter&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/PYTHON-DJANGO%20%2F%20AI-111827?style=for-the-badge&logo=python&logoColor=38bdf8" />
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/POSTGRES-NEON%20%2F%20REDIS-0f172a?style=for-the-badge&logo=postgresql&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/VAPT%20%26%20SOC-SECURITY-111827?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+  <img src="https://img.shields.io/badge/ELECTRON-DESKTOP%20POS-0f172a?style=for-the-badge&logo=electron&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/LINUX-SYSTEMS-111827?style=for-the-badge&logo=linux&logoColor=FCC624" />
 </div>
 
 ## SYSTEM PROFILE
 
 ```txt
-IDENTITY     : MHD NIHAD
-DOMAIN       : Cybersecurity + Software Engineering
-ROLE         : Cybersecurity Researcher / Full-Stack Developer / Flutter Developer
-FOCUS        : Secure Software • Real-World Systems • Digital Product Engineering
-STATUS       : Building, testing, breaking, improving
+IDENTITY     : MHD NIHAD (@MohammedNihadv)
+ORG          : Fedaration Technologies (https://fedaration.in)
+ROLE         : Cybersecurity Researcher • Full-Stack & Flutter Engineer
+FOCUS        : Secure Architecture • Enterprise Software • Applied AI • Open Source
+STATUS       : Building, breaking, hardening, shipping
 ```
 
 ```txt
 OPERATING AREAS
 
-[01] Web Platforms        -> Full-stack applications, APIs, dashboards
-[02] Mobile Systems       -> Flutter apps with clean architecture
-[03] Business Software    -> POS, billing, inventory, management tools
-[04] Cloud Integration    -> Supabase, Firebase, authentication, storage
-[05] Security Research    -> SOC, VAPT, SIEM, OWASP, network security
-[06] System Mindset       -> Build better. Break smarter. Secure deeper.
+[01] Enterprise & SaaS   -> GST ERP, fleet ticketing (DotBus), hostel ops (Retreat HMS)
+[02] Web Platforms       -> Next.js, React, TypeScript, NestJS, Express, Django REST
+[03] Cross-Platform Apps -> Flutter (Android, Windows, macOS, Linux) & Electron POS
+[04] Data & Cloud        -> PostgreSQL, Neon, Prisma, Redis, S3/Object Storage
+[05] Applied AI          -> RAG pipelines, pgvector search, document intelligence
+[06] Security Research   -> SOC, VAPT, OWASP, SAST/CodeQL, Auth & Crypto hardening
 ```
 
-```txt
-CURRENT MODE : Learning continuously
-BUILD STYLE  : Practical, scalable, security-aware
-GOAL         : Create software that works beyond the demo stage
-```
+## FEATURED WORK
+
+* 🎵 **[Euphony](https://github.com/MohammedNihadv/Euphony)** — 100% ad-free, open-source offline-first music player built with Flutter for Android, Windows, macOS, and Linux.
+* 🏢 **[Fedaration Technologies](https://github.com/Fedaration-Technologies)** — Engineering suite powering **Fedaration ERP**, **DotBus** (transit & ETM POS), **Retreat HMS**, and **Applied AI** platforms at [fedaration.in](https://fedaration.in/).
+* 🌐 **[Portfolio](https://github.com/MohammedNihadv/Portfolio)** — Personal developer portfolio highlighting web, mobile, and security engineering work.
 
 ## ACTIVITY STATUS
 
@@ -68,13 +76,16 @@ GOAL         : Create software that works beyond the demo stage
 ## CONNECT
 
 <p>
-  <a href="https://github.com/MohammedNihadv">
-    <img src="https://img.shields.io/badge/GitHub-MohammedNihadv-111827?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://fedaration.in/">
+    <img src="https://img.shields.io/badge/Website-fedaration.in-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" />
+  </a>
+  <a href="https://github.com/sponsors/MohammedNihadv">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-111827?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA" />
+  </a>
+  <a href="https://www.linkedin.com/in/mhd-nihad-v-27a397248">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
   </a>
   <a href="mailto:mhdnihadv@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-  </a>
-  <a href="https://www.linkedin.com/in/mhd-nihad-v-27a397248">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
   </a>
 </p>

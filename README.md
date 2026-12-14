@@ -59,7 +59,7 @@ GOAL         : Create software that works beyond the demo stage
 
 ### ACTIVITY MAP
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohammedNihadv&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=38bdf8&line=38bdf8&point=e5e7eb" width="100%" alt="GitHub Activity Graph" />
+<img src="./activity-graph.svg" width="100%" alt="GitHub Activity Graph" />
 
 </td>
 </tr>
